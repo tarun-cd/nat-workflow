@@ -1,0 +1,11 @@
+[Unit]
+Description=NAT SNAT Service
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/nat/snat.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
